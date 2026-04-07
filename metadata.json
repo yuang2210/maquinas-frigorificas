@@ -1,0 +1,5 @@
+{
+  "name": "Simulador de Ciclo de Refrigeração",
+  "description": "Um simulador interativo de máquinas frigoríficas (ciclo de compressão de vapor) com diagramas P-h e controles em tempo real.",
+  "requestFramePermissions": []
+}
