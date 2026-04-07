@@ -13,21 +13,8 @@ import {
   Flame,
   Activity
 } from 'lucide-react';
-import { 
-  ScatterChart, 
-  Scatter, 
-  XAxis, 
-  YAxis, 
-  ZAxis, 
-  CartesianGrid, 
-  Tooltip, 
-  ResponsiveContainer, 
-  Line, 
-  ComposedChart,
-  Area
-} from 'recharts';
 import { motion, AnimatePresence } from 'motion/react';
-import { calculateCycle, getSaturationCurve } from './lib/thermo';
+import { calculateCycle } from './lib/thermo';
 import { clsx, type ClassValue } from 'clsx';
 import { twMerge } from 'tailwind-merge';
 
